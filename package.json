@@ -1,0 +1,28 @@
+{
+  "name": "zeroxfashion-full-stack",
+  "version": "1.0.0",
+  "description": "",
+  "keywords": [
+    "full-stack"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "Zerox-fashion-Tech"
+  },
+  "license": "ISC",
+  "author": "Ranjay Kumar",
+  "type": "commonjs",
+  "main": "index.js",
+ "scripts": {
+    "install-all": "npm install && cd backend && npm install && cd ../frontend && npm install",
+    "build": "cd frontend && npm install && npm run build",
+    "start": "cd backend && npm start",
+    "dev": "concurrently \"npm run start:backend\" \"npm run start:frontend\"",
+    "start:backend": "npm --prefix backend run dev",
+    "start:frontend": "npm --prefix frontend run dev",
+    "seed": "npm --prefix backend run seed"
+  },
+"devDependencies": {
+    "concurrently": "^10.1.0"
+  }
+}

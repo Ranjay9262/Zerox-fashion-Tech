@@ -1,0 +1,37 @@
+$kind: http-request
+name: http://localhost:3000/api/products
+description: |-
+  Generated from cURL: curl --location 'http://localhost:3000/api/products' \
+  --header 'Authorization: Bearer YOUR_ADMIN_TOKEN' \
+  --form 'name="Wireless Headphones"' \
+  --form 'description="Noise-cancelling over-ear headphones"' \
+  --form 'price="2499"' \
+  --form 'category="Electronics"' \
+  --form 'stock="25"' \
+  --form 'image=@"C:/path/to/product.jpg"'
+url: "{{baseUrl}}/api/products"
+method: POST
+headers:
+  Authorization: Bearer YOUR_ADMIN_TOKEN
+body:
+  type: formdata
+  content:
+    - type: text
+      key: name
+      value: Wireless Headphones
+    - type: text
+      key: description
+      value: Noise-cancelling over-ear headphones
+    - type: text
+      key: price
+      value: "2499"
+    - type: text
+      key: category
+      value: Electronics
+    - type: text
+      key: stock
+      value: "25"
+    - type: file
+      key: image
+      src: C:/path/to/product.jpg
+order: 1000

@@ -1,0 +1,5 @@
+$kind: http-request
+name: ADMIN -- ALL GET USER
+url: ""
+method: GET
+order: 7000

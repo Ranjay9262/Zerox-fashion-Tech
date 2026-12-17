@@ -1,0 +1,4 @@
+name: ShopNest-MERN
+values:
+  - key: baseUrl
+    value: 'http://localhost:3000'

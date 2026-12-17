@@ -1,0 +1,5 @@
+$kind: http-request
+name: Admin-- All Orders
+url: ""
+method: GET
+order: 3000
